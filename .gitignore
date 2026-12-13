@@ -1,0 +1,23 @@
+# Secrets / credentials - never commit
+.env
+token.json
+
+# Personal scratch notes (may contain OAuth codes / URLs)
+mynotes.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs / data
+*.log
+data/
+logs/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
